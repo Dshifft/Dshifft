@@ -1,146 +1,49 @@
-<div align="center">
-  <img src="assets/profile-banner.png" alt="Paisaje nórdico de montañas, bosque y lago al atardecer" width="100%" />
+<img src="assets/profile-terminal.svg" width="100%" alt="Jorge Bellido Lobera (@Dshifft) — Software engineering, backend and cybersecurity. Third place at NASA Space Apps Challenge Oslo 2026." />
 
-  <h1>Dshifft</h1>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jorgebellidolobera/">LinkedIn</a> ·
+  <a href="https://github.com/Dshifft?tab=repositories">Repositories</a> ·
+  <a href="#español">Español</a>
+</p>
 
-  <p><strong>Software Engineering · Cybersecurity · Backend Systems</strong></p>
+## About me
 
-  <img src="https://img.shields.io/badge/FOCUS-BACKEND%20%26%20SECURITY-9B111E?style=for-the-badge&labelColor=0B0B0B" alt="Backend and security" />
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20LEARN-9B111E?style=for-the-badge&labelColor=0B0B0B" alt="Open to learn" />
-</div>
+I'm Jorge, a fourth-year Computer Engineering student at the University of Zaragoza, specialising in Software Engineering. I'm spending an Erasmus semester at Kristiania University of Applied Sciences in Oslo, taking courses from its master's programme in Cybersecurity. Studying in an international classroom has introduced me to different ways of working with a team. [LinkedIn](https://no.linkedin.com/in/jorgebellidolobera)
 
----
+I'm interested in backend development and how security decisions carry through from API design to deployment. My banking API coursework gave me a chance to put that into practice with authentication, access control and a containerised deployment.
 
-## `> English version`
+### Experience
 
-### `> about`
+Alongside my studies, I worked at **Hormiperga** as a concrete plant operator. I operated heavy machinery and supported preventive maintenance, logistics and technical documentation.
 
-| `01 / IDENTITY` | `02 / FOCUS` |
-| :--- | :--- |
-| **Dshifft**<br>Software engineering student. | **Systems with purpose**<br>Backend, system design, and applied security. |
-| A technical profile in progress. | Learn by doing, iterate, improve. |
+## Hackathon
 
-> `// working principle`<br>
-> I do not collect technologies for their own sake. I focus on understanding how things work, solving problems, and improving with every iteration.
+**3rd place · NASA Space Apps Challenge, Oslo (2026).** With team ENJORED, I helped design a map for planning routes across Mars. We focused on which terrain details would help an explorer choose a route and how to make that information easy to read. [Challenge brief](https://www.spaceappschallenge.org/2026/challenges/interplanetary-survival-guide-martian-map/) · [LinkedIn](https://no.linkedin.com/in/jorgebellidolobera)
 
-### `> education`
+## Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🎓 Software Engineering</h3>
-      <p>Final stage of study, with a foundation in software development, problem-solving, and systems.</p>
-    </td>
-    <td width="50%">
-      <h3>🛡️ Cybersecurity</h3>
-      <p>Ongoing postgraduate study, focused on application security and system design.</p>
-    </td>
-  </tr>
-</table>
+- **[Banking REST API](https://github.com/Dshifft/EndPoint_CloudSecurity_Exam)** — Cloud security coursework with FastAPI, PostgreSQL, Nginx and Docker Compose.
+- **Codenames** — Real-time multiplayer platform for web and Android. Spring Boot and WebSockets/STOMP handle game state, turns and chat. Authentication uses JWT and OAuth.
 
-### `> journey`
+**Toolkit** · Java / Spring Boot · Python / FastAPI · C++ · SQL · Docker · Git
 
-<pre>
-  ●  TECHNICAL EDUCATION
-  │  Software Engineering → Cybersecurity
-  │
-  ●  TRANSFERABLE EXPERIENCE
-  │  Industrial environments, operational coordination, and customer-facing work.
-  │
-  ◉  NOW
-     Going deeper into backend development, architecture, and security.
-</pre>
+## Español
 
-<div align="center">
+### Sobre mí
 
-`PORTFOLIO` &nbsp; ████████░░ &nbsp; `IN PROGRESS`
+Soy Jorge y estudio cuarto de Ingeniería Informática en la Universidad de Zaragoza, con especialidad en Ingeniería del Software. Estoy de Erasmus en Kristiania University of Applied Sciences, en Oslo, donde curso asignaturas de su máster en Ciberseguridad. Estudiar en un entorno internacional me ha permitido conocer distintas formas de trabajar en equipo. [LinkedIn](https://no.linkedin.com/in/jorgebellidolobera)
 
-</div>
+Me interesa el desarrollo backend y cómo se aplica la seguridad desde el diseño de una API hasta su despliegue. En mi proyecto de la API bancaria he trabajado con autenticación, control de acceso y despliegue en contenedores.
 
-### `> toolkit`
+### Experiencia
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-0B0B0B?style=for-the-badge&logo=openjdk&logoColor=E31B23" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0B0B0B?style=for-the-badge&logo=c%2B%2B&logoColor=E31B23" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-0B0B0B?style=for-the-badge&logo=python&logoColor=E31B23" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-0B0B0B?style=for-the-badge&logo=postgresql&logoColor=E31B23" alt="SQL" />
-  <br />
-  <img src="https://img.shields.io/badge/Git-0B0B0B?style=for-the-badge&logo=git&logoColor=E31B23" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-0B0B0B?style=for-the-badge&logo=docker&logoColor=E31B23" alt="Docker" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-0B0B0B?style=for-the-badge&logo=springboot&logoColor=E31B23" alt="Spring Boot" />
-</div>
+He compaginado mis estudios con el trabajo como operario en una planta de hormigón de **Hormiperga**. Manejé maquinaria pesada y apoyé tareas de mantenimiento preventivo, logística y documentación técnica.
 
-### `> featured project`
+### Hackatón
 
-<table>
-  <tr>
-    <td width="28%" align="center"><h3>CODENAMES</h3><sub>Multiplayer platform</sub></td>
-    <td>
-      Real-time multiplayer platform for web and Android.<br><br>
-      <code>Spring Boot</code> · <code>WebSockets / STOMP</code> · <code>JWT</code> · <code>OAuth</code><br><br>
-      State synchronization, chat, turn management, and authentication.
-    </td>
-  </tr>
-</table>
+**3.er puesto · NASA Space Apps Challenge, Oslo (2026).** Con el equipo ENJORED diseñé un mapa para planificar rutas por Marte. Nos centramos en qué información del terreno ayudaría a elegir una ruta y cómo mostrarla de un vistazo. [Enunciado del reto](https://www.spaceappschallenge.org/2026/challenges/interplanetary-survival-guide-martian-map/) · [LinkedIn](https://no.linkedin.com/in/jorgebellidolobera)
 
-### `> exploring now`
+### Proyectos
 
-| In progress | Direction |
-| :--- | :--- |
-| Building projects with context and technical judgement. | Backend engineering · QA · System design · Application security |
-
----
-
-## `> Versión en español`
-
-### `> sobre mí`
-
-| `01 / IDENTIDAD` | `02 / ENFOQUE` |
-| :--- | :--- |
-| **Dshifft**<br>Estudiante de ingeniería de software. | **Sistemas con intención**<br>Backend, diseño de sistemas y seguridad aplicada. |
-| Un perfil técnico en evolución. | Aprender haciendo, iterar y mejorar. |
-
-> `// principio de trabajo`<br>
-> No busco acumular tecnología por tecnología: me interesa entender cómo funcionan las cosas, resolver problemas y mejorar en cada paso.
-
-### `> formación`
-
-Ingeniería de software en etapa final de formación, con una base centrada en desarrollo de software, resolución de problemas y sistemas. Formación de posgrado en ciberseguridad en curso, con interés en seguridad de aplicaciones y diseño de sistemas.
-
-### `> trayectoria`
-
-<pre>
-  ●  FORMACIÓN TÉCNICA
-  │  Ingeniería de software → Ciberseguridad
-  │
-  ●  EXPERIENCIA TRANSFERIBLE
-  │  Entornos industriales, coordinación operativa y atención al público.
-  │
-  ◉  AHORA
-     Profundizando en desarrollo backend, arquitectura y seguridad.
-</pre>
-
-### `> herramientas`
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-0B0B0B?style=for-the-badge&logo=openjdk&logoColor=E31B23" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0B0B0B?style=for-the-badge&logo=c%2B%2B&logoColor=E31B23" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-0B0B0B?style=for-the-badge&logo=python&logoColor=E31B23" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-0B0B0B?style=for-the-badge&logo=postgresql&logoColor=E31B23" alt="SQL" />
-  <br />
-  <img src="https://img.shields.io/badge/Git-0B0B0B?style=for-the-badge&logo=git&logoColor=E31B23" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-0B0B0B?style=for-the-badge&logo=docker&logoColor=E31B23" alt="Docker" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-0B0B0B?style=for-the-badge&logo=springboot&logoColor=E31B23" alt="Spring Boot" />
-</div>
-
-### `> proyecto destacado`
-
-**CODENAMES** — Plataforma multijugador en tiempo real para web y Android, con sincronización de estado, chat, turnos y autenticación mediante Spring Boot, WebSockets/STOMP, JWT y OAuth.
-
-### `> explorando ahora`
-
-Backend engineering · QA · Diseño de sistemas · Seguridad de aplicaciones
-
-<div align="center">
-  <sub>Curiosity, consistency, and continuous improvement.</sub>
-</div>
+- **[API REST bancaria](https://github.com/Dshifft/EndPoint_CloudSecurity_Exam)** · Proyecto de seguridad en la nube con FastAPI, PostgreSQL, Nginx y Docker Compose.
+- **Codenames** · Plataforma multijugador en tiempo real para web y Android con Spring Boot, WebSockets/STOMP, JWT y OAuth.
